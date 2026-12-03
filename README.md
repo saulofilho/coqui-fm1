@@ -1,5 +1,7 @@
 # COQUÍ
 
+[![Available on the FM-1 Firmware Hub](https://img.shields.io/badge/FM--1%20Firmware%20Hub-available-2ea44f)](https://thefirmwarehub.com/firmware/coqui/)
+
 **A Latin and Caribbean groovebox firmware for the M-VAVE FM-1.** Salsa, bomba, plena, perreo, merengue, cumbia:
 congas, bongos, timbales, güiro, clave and cowbell, all synthesized on the FM-1, played by hand or by the sequencer,
 with a HUMAN knob that loosens the hand.
